@@ -11,3 +11,7 @@ The website introduces visitors to some of Ethiopia's famous tourist destination
 - Images of beautiful places in Ethiopia.
 - Simple and user-friendly navigation.
 - Responsive layout (if implemented).
+🛠️ Technologies Used
+- HTML5 – Website structure and content.
+- CSS3 – Styling, layout, and visual design.
+
