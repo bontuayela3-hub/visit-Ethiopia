@@ -21,3 +21,9 @@ Through this project, I practiced:
 - Working with images and layouts.
 - Using CSS Flexbox and other layout techniques.
 - Improving website design and user experience.
+🚀 Getting Started
+To view the project locally:
+1. Clone the repository:
+https://github.com/bontuayela3-hub/visit-Ethiopia.git
+2. Open the project folder.
+3. Open index.html in your browser.
