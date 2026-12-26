@@ -31,3 +31,7 @@ https://github.com/bontuayela3-hub/visit-Ethiopia.git
 This project was created for learning and practice purposes as part of my journey in frontend web development.
 👩‍💻 Developer
 Bontu Ayela
+Software Engineering Student | Aspiring Full-Stack Developer
+GitHub: @bontuayela3-hub
+
+⭐ If you find this project interesting, feel free to explore the repository!
