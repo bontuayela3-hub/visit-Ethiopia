@@ -27,3 +27,5 @@ To view the project locally:
 https://github.com/bontuayela3-hub/visit-Ethiopia.git
 2. Open the project folder.
 3. Open index.html in your browser.
+📚 Project Purpose
+This project was created for learning and practice purposes as part of my journey in frontend web development.
