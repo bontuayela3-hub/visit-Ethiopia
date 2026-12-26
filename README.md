@@ -14,4 +14,10 @@ The website introduces visitors to some of Ethiopia's famous tourist destination
 🛠️ Technologies Used
 - HTML5 – Website structure and content.
 - CSS3 – Styling, layout, and visual design.
-
+🎯 Learning Objectives
+Through this project, I practiced:
+- Creating structured web pages using HTML.
+- Styling elements using CSS.
+- Working with images and layouts.
+- Using CSS Flexbox and other layout techniques.
+- Improving website design and user experience.
