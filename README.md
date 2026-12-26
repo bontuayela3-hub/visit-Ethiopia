@@ -1,0 +1,6 @@
+🇪🇹 Visit Ethiopia
+A simple tourism website developed as an HTML and CSS practice project to showcase Ethiopia's beautiful destinations, culture, history, and natural attractions.
+📌 About the Project
+Visit Ethiopia is a frontend web development exercise created to practice and improve my skills in HTML and CSS.
+
+The website introduces visitors to some of Ethiopia's famous tourist destinations and highlights the country's cultural and natural beauty.
